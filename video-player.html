@@ -1,0 +1,58 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">EduLearn</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="course-details.html">← Back to Course</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container my-5">
+    <div class="row g-4">
+        <div class="col-lg-8">
+            <div class="ratio ratio-16x9 bg-dark rounded-3">
+                <video id="mainVideo" controls class="w-100">
+                    <source src="lesson1.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            
+            <div class="mt-4 d-flex justify-content-between align-items-center">
+                <h3>Introduction to HTML</h3>
+                <div class="progress" style="width: 200px">
+                    <div class="progress-bar" role="progressbar" style="width: 25%">25%</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    Course Content
+                </div>
+                <div class="list-group list-group-flush lesson-list">
+                    <a href="#" class="list-group-item list-group-item-action active">
+                        1. Introduction to HTML
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        2. Basic HTML Structure
+                    </a>
+                    // ... more lessons ...
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="bg-dark text-white py-4 mt-5">
+    <div class="container text-center">
+        <p>© 2024 EduLearn. All rights reserved.</p>
+    </div>
+</footer>

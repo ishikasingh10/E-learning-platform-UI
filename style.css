@@ -1,0 +1,55 @@
+.review-media-preview {
+    max-width: 200px;
+    border-radius: 8px;
+    margin: 0.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.accordion-button:not(.collapsed) {
+    background: rgba(13, 110, 253, 0.1);
+}
+
+.helpful-btn {
+    transition: all 0.2s;
+}
+
+.helpful-btn:disabled {
+    opacity: 0.7;
+    background: #e9ecef;
+}
+
+:root {
+    --bg-primary: #ffffff;
+    --text-primary: #212529;
+    --card-bg: #f8f9fa;
+}
+
+[data-theme="dark"] {
+    --bg-primary: #1a1a1a;
+    --text-primary: #f8f9fa;
+    --card-bg: #2d2d2d;
+}
+
+body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: all 0.3s ease;
+}
+
+.card {
+    background-color: var(--card-bg);
+}
+
+.loading-spinner {
+    display: inline-block;
+    width: 2rem;
+    height: 2rem;
+    border: 0.25em solid currentColor;
+    border-right-color: transparent;
+    border-radius: 50%;
+    animation: spinner 0.75s linear infinite;
+}
+
+@keyframes spinner {
+    to { transform: rotate(360deg); }
+}

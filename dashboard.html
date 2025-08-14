@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Same head content as index.html -->
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <!-- Same navbar with 'Dashboard' link -->
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <div class="col-lg-3 col-xl-2 p-3 bg-light">
+                <div class="list-group">
+                    <a href="#my-courses" class="list-group-item list-group-item-action active">
+                        My Courses
+                    </a>
+                    <a href="#payment" class="list-group-item list-group-item-action">
+                        Payment Methods
+                    </a>
+                    <a href="#settings" class="list-group-item list-group-item-action">
+                        Account Settings
+                    </a>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-9 col-xl-10 p-4">
+                <div id="my-courses">
+                    <h2 class="mb-4">Enrolled Courses</h2>
+                    <div class="row g-4">
+                        <!-- Course cards with progress -->
+                        <div class="col-md-6 col-lg-4">
+                            <div class="card h-100">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between mb-3">
+                                        <h5>Web Development</h5>
+                                        <span class="badge bg-success">65%</span>
+                                    </div>
+                                    <div class="progress mb-3">
+                                        <div class="progress-bar" style="width: 65%"></div>
+                                    </div>
+                                    <button class="btn btn-outline-primary w-100">
+                                        Continue Learning
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        // ... more courses ...
+                    </div>
+                </div>
+
+                <div id="payment" class="d-none">
+                    <h2 class="mb-4">Payment Methods</h2>
+                    <div class="row g-4">
+                        <div class="col-lg-6">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h5>Add Payment Method</h5>
+                                    <form id="paymentForm">
+                                        <div class="mb-3">
+                                            <label class="form-label">Card Number</label>
+                                            <input type="text" class="form-control" placeholder="4242 4242 4242 4242">
+                                        </div>
+                                        <div class="row g-3 mb-3">
+                                            <div class="col-md-6">
+                                                <label class="form-label">Expiry Date</label>
+                                                <input type="text" class="form-control" placeholder="MM/YY">
+                                            </div>
+                                            <div class="col-md-6">
+                                                <label class="form-label">CVC</label>
+                                                <input type="text" class="form-control" placeholder="123">
+                                            </div>
+                                        </div>
+                                        <button class="btn btn-primary w-100">Add Card</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Same footer and scripts as index.html -->
+</body>
+</html>
